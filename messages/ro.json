@@ -296,5 +296,11 @@
         "body": "NutriVibe este oferit ca atare. Consultă întotdeauna un specialist în sănătate înainte de a face schimbări majore în alimentație."
       }
     }
+  },
+  "cookieConsent": {
+    "title": "Prețuim confidențialitatea ta",
+    "description": "Folosim analize prietenoase cu confidențialitatea pentru a îmbunătăți experiența ta. Nu colectăm sau partajăm date personale.",
+    "learnMore": "Află mai multe",
+    "accept": "Am înțeles"
   }
 }

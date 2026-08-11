@@ -296,5 +296,11 @@
         "body": "NutriVibe wird ohne Gewähr bereitgestellt. Konsultiere immer eine medizinische Fachkraft, bevor du größere Ernährungsumstellungen vornimmst."
       }
     }
+  },
+  "cookieConsent": {
+    "title": "Wir schätzen deine Privatsphäre",
+    "description": "Wir verwenden datenschutzfreundliche Analysen zur Verbesserung deiner Erfahrung. Es werden keine personenbezogenen Daten gesammelt oder weitergegeben.",
+    "learnMore": "Mehr erfahren",
+    "accept": "Verstanden"
   }
 }

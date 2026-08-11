@@ -9,6 +9,7 @@ import { ThemeScript } from "@/components/theme/theme-script";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { ScrollToTopButton } from "@/components/site/scroll-to-top-button";
+import { CookieConsent } from "@/components/site/CookieConsent";
 import { type Locale, locales } from "@/i18n/routing";
 import { VercelInsights } from "@/components/analytics/vercel-insights";
 import { buildSiteMetadata } from "@/lib/seo";
@@ -71,6 +72,7 @@ export default async function LocaleLayout({
             </main>
             <ScrollToTopButton />
             <Footer />
+            <CookieConsent />
           </Providers>
         </NextIntlClientProvider>
         <VercelInsights />

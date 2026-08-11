@@ -296,5 +296,11 @@
         "body": "NutriVibe is provided on an as-is basis. Always consult a healthcare professional before making significant dietary changes."
       }
     }
+  },
+  "cookieConsent": {
+    "title": "We value your privacy",
+    "description": "We use privacy-friendly analytics to improve your experience. No personal data is collected or shared.",
+    "learnMore": "Learn more",
+    "accept": "Got it"
   }
 }
