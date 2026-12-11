@@ -16,20 +16,20 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "scrollToTop": "Back to top",
-    "scrollToTopShort": "Top"
+    "scrollToTopShort": "Top",
+    "watch": "Apple Watch"
   },
   "hero": {
-    "badge": "AI-powered nutrition",
-    "title": "The",
-    "highlight": "AI food scanner",
-    "titleEnd": "that counts calories for you",
-    "subtitle": "Snap a photo and get instant calories and macros. NutriVibe tracks your meals, water and fasting, and keeps you motivated with an AI coach that actually gets you.",
+    "badge": "AI food scanner · iPhone & Apple Watch",
+    "titleA": "Eat smart.",
+    "titleB": "Train hard.",
+    "subtitle": "Snap a photo and get calories and macros in seconds. Track water, fasting, weight and workouts — with an AI coach that keeps you on pace.",
     "ctaPrimary": "Download on the App Store",
-    "ctaSecondary": "See how it works",
-    "trust": "Loved by health-conscious people worldwide",
-    "ratingLabel": "4.9 average rating",
-    "screenshotAlt": "NutriVibe Today dashboard with calories, macros and hydration",
-    "motivation": "You've got this! 💪"
+    "ctaSecondary": "See what's inside",
+    "screenshotAlt": "NutriVibe Today dashboard with calories, macros and fasting",
+    "chipKcal": "kcal left today",
+    "chipFast": "fasting · 16:8",
+    "h1Keyword": "AI food scanner and calorie counter for iPhone"
   },
   "socialProof": {
     "ratingValue": "4.9",
@@ -40,96 +40,59 @@
     "languagesLabel": "Languages supported"
   },
   "features": {
-    "title": "Everything you need to eat well",
-    "subtitle": "Powerful tracking made effortless — so healthy habits finally stick.",
-    "peek": {
-      "today": "All in Today ✨",
-      "aiScan": "Snap & log 📸",
-      "fasting": "On track ⏱️",
-      "recipes": "For you 🥗",
-      "progressCalories": "See trends 📈",
-      "progressWeight": "Your journey 💪",
-      "foodSearch": "Find any food 🔍",
-      "foodDetails": "Full facts 🧪"
-    },
-    "items": {
-      "today": {
-        "name": "Your nutrition at a glance",
-        "description": "Calorie ring, macros, hydration and fasting in one calm Today dashboard."
-      },
-      "logging": {
-        "name": "Smart Food Logging",
-        "description": "Log meals in seconds with a huge Open Food Facts database and a built-in barcode scanner."
-      },
-      "aiScan": {
-        "name": "AI Food Scanner",
-        "description": "Snap a meal for instant calories and macros. Uses 1 AI credit per scan (included in AI Pro’s 100/month bucket)."
-      },
-      "water": {
-        "name": "Water Tracking",
-        "description": "Hit daily hydration goals with quick-add cups that sync with Apple Health."
-      },
-      "macros": {
-        "name": "Macro & Calorie Goals",
-        "description": "Get a personalized macro calculator with daily targets for protein, carbs and fat."
-      },
-      "fasting": {
-        "name": "Intermittent Fasting",
-        "description": "Run flexible fasting plans with a live timer and metabolic stage insights."
+    "eyebrow": "Everything in one pulse",
+    "titleA": "Built to be",
+    "titleB": "fast.",
+    "subtitle": "Food, progress and training in one calm app.",
+    "rows": {
+      "scan": {
+        "eyebrow": "Scan & log",
+        "title": "Log food in",
+        "highlight": "seconds.",
+        "lead": "Snap a photo, scan a barcode or search millions of foods. See calories, macros and portions before you add.",
+        "points": [
+          "AI photo, barcode and text search",
+          "Macros and Nutri-Score per portion",
+          "Daily kcal left, always visible"
+        ],
+        "alts": [
+          "Add food screen",
+          "Food detail with macros",
+          "Today dashboard"
+        ]
       },
       "progress": {
-        "name": "Progress & Body Tracking",
-        "description": "Track weight and measurements with clean Apple-style charts and Apple Health sync."
+        "eyebrow": "Progress",
+        "title": "See the",
+        "highlight": "full picture.",
+        "lead": "Calories vs goal, weight trend, streaks and fasting — week, month or year, all in one place.",
+        "points": [
+          "Days on target and streak counter",
+          "Weight dial with a clear goal line",
+          "Fasting stages with a live timer"
+        ],
+        "alts": [
+          "Progress charts",
+          "Weight scale dial",
+          "Fasting timer"
+        ]
       },
-      "recipes": {
-        "name": "Recipes & AI Suggest",
-        "description": "Browse recipes with Pro. AI Suggest: describe a craving to search the database (0 credits) or generate a full recipe (1 credit)."
-      },
-      "progressCalories": {
-        "name": "Calorie trends",
-        "description": "Line and bar charts for daily intake vs your goal — spot patterns at a glance."
-      },
-      "progressWeight": {
-        "name": "Weight tracking",
-        "description": "Log weight over weeks and months with a clear goal line and Apple Health sync."
-      },
-      "foodSearch": {
-        "name": "Search & log food",
-        "description": "Search Open Food Facts, scan barcodes, filter by meal and add foods in seconds."
-      },
-      "foodDetails": {
-        "name": "Rich food details",
-        "description": "Nutri-Score, macros per serving, smart portions and Vibe tips before you log."
-      },
-      "watch": {
-        "name": "Apple Watch App",
-        "description": "Log water, start fasts and check your day right from your wrist."
-      },
-      "coach": {
-        "name": "Vibe AI Coach",
-        "description": "A motivating mascot that reads your habits and turns them into clear next steps."
-      },
-      "sync": {
-        "name": "Cloud Sync",
-        "description": "Your data stays securely in sync across all of your devices."
-      }
-    }
-  },
-  "howItWorks": {
-    "title": "Healthy habits in three steps",
-    "subtitle": "Start today and see momentum build within the first week.",
-    "steps": {
-      "one": {
-        "title": "Set your goals",
-        "description": "Tell NutriVibe your goal and preferences. We build your personalized calorie and macro plan."
-      },
-      "two": {
-        "title": "Log with AI",
-        "description": "Snap a photo, scan a barcode or search. Logging a meal takes just seconds."
-      },
-      "three": {
-        "title": "Watch your progress",
-        "description": "See clear trends, keep your streak, and let Vibe keep you motivated every day."
+      "gym": {
+        "eyebrow": "Gym",
+        "title": "Train with",
+        "highlight": "a plan.",
+        "lead": "Follow your weekly plan, log every set and let the timer run your rest and HIIT rounds.",
+        "points": [
+          "Weekly plan with meals and workouts",
+          "Set by set: reps, weight, rest",
+          "HIIT timer for work and rest rounds"
+        ],
+        "alts": [
+          "Workout plan",
+          "Exercise set logging",
+          "Rest timer",
+          "HIIT interval timer"
+        ]
       }
     }
   },
@@ -185,7 +148,13 @@
         "100 AI credits per month (shared pool, not unlimited)",
         "When used up: scan packs or next month"
       ]
-    }
+    },
+    "packs": {
+      "title": "Scan packs",
+      "body": "Never expire. For Free and Pro when you need more AI.",
+      "unit": "scans"
+    },
+    "trial": "1-week free trial on first subscription"
   },
   "faq": {
     "title": "Frequently asked questions",
@@ -217,25 +186,8 @@
       }
     }
   },
-  "vibe": {
-    "name": "Vibe",
-    "floats": {
-      "heroLeft": "Hey — log something? 🌱",
-      "heroRight": "You've got this! 💪",
-      "heroPeek": "Today at a glance ✨",
-      "social": "Small wins add up 🌟",
-      "featuresSide": "Not sure what to eat?",
-      "howItWorksSide": "Start with one meal today 🍽️"
-    },
-    "howItWorks": "Hey — log something? 🌱",
-    "features": "Try AI Suggest in Recipes 🥗",
-    "pricing": "Pick the plan that fits you ✨",
-    "faq": "Ask away — I nudge you in the app too.",
-    "finalCta": "Keep going! 🎉",
-    "footer": "Proud of you. Rest up. 🌟"
-  },
   "finalCta": {
-    "title": "Start your healthiest chapter today",
+    "title": "Find your vibe.",
     "subtitle": "Download NutriVibe free and let your AI coach turn small wins into lasting habits.",
     "cta": "Download on the App Store"
   },
@@ -250,10 +202,16 @@
       "pricing": "Pricing",
       "faq": "FAQ",
       "privacy": "Privacy Policy",
-      "terms": "Terms of Service"
+      "terms": "Terms of Service",
+      "watch": "Apple Watch"
     },
     "languageHeading": "Language",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "ctaA": "Ready to feel",
+    "ctaB": "the pulse?",
+    "platforms": "Built for iPhone and Apple Watch",
+    "trademark": "Apple and App Store are trademarks of Apple Inc.",
+    "availability": "Available on the App Store for iPhone and Apple Watch."
   },
   "legal": {
     "backHome": "Back to home",
@@ -302,5 +260,27 @@
     "description": "We use privacy-friendly analytics to improve your experience. No personal data is collected or shared.",
     "learnMore": "Learn more",
     "accept": "Got it"
+  },
+  "marquee": [
+    "AI food scan",
+    "Macros",
+    "Fasting",
+    "Gym timer",
+    "Weigh in",
+    "Apple Watch",
+    "Progress"
+  ],
+  "watch": {
+    "eyebrow": "Apple Watch",
+    "titleA": "Your day,",
+    "titleB": "on your wrist.",
+    "lead": "Everything you need between meals and sets — without taking out your phone.",
+    "captions": {
+      "today": "Today",
+      "add": "Quick add",
+      "fasting": "Fasting",
+      "timer": "Gym timer",
+      "water": "Water"
+    }
   }
 }

@@ -2,7 +2,10 @@ export const APP_STORE_URL =
   "https://apps.apple.com/bg/app/nutrivibe-ai-food-scanner/id6762268159";
 
 export function getSiteOrigin(): URL {
-  const raw = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+  const raw =
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    (vercelHost ? `https://${vercelHost}` : "http://localhost:3000");
   try {
     return new URL(raw.endsWith("/") ? raw.slice(0, -1) : raw);
   } catch {
@@ -12,7 +15,7 @@ export function getSiteOrigin(): URL {
 
 export const navAnchors = [
   { id: "features", labelKey: "features" },
-  { id: "how-it-works", labelKey: "howItWorks" },
+  { id: "watch", labelKey: "watch" },
   { id: "pricing", labelKey: "pricing" },
   { id: "faq", labelKey: "faq" },
 ] as const;

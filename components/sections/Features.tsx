@@ -1,175 +1,66 @@
-import Image from "next/image";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 
-import { VibeBanner } from "@/components/mascot/vibe-banner";
 import { ScrollReveal } from "@/components/motion/scroll-reveal";
-import { FeatureShowcaseCard } from "@/components/sections/FeatureShowcaseCard";
-import { MASCOT, type MascotSrc } from "@/lib/mascot";
-import { SCREENSHOTS } from "@/lib/screenshots";
-import { BrandIcon, type BrandIconName } from "@/components/ui/brand-icon";
+import { PhoneShot } from "@/components/ui/PhoneShot";
+import { appShot } from "@/lib/media";
 
-type Showcase = {
-  key: string;
-  icon: BrandIconName;
-  accent: string;
-  src: string;
-  index: string;
-};
-
-type Compact = {
-  key: string;
-  icon: BrandIconName;
-  accent: string;
-};
-
-const showcaseEyebrow: Record<string, string> = {
-  today: "TODAY",
-  aiScan: "AI SCAN",
-  fasting: "FASTING",
-  recipes: "RECIPES",
-  progressCalories: "PROGRESS",
-  progressWeight: "BODY",
-  foodSearch: "FOOD LOG",
-  foodDetails: "DETAILS",
-};
-
-const showcaseMascot: Record<string, MascotSrc> = {
-  today: MASCOT.encouraging,
-  aiScan: MASCOT.thinking,
-  fasting: MASCOT.happy,
-  recipes: MASCOT.celebrating,
-  progressCalories: MASCOT.encouraging,
-  progressWeight: MASCOT.happy,
-  foodSearch: MASCOT.thinking,
-  foodDetails: MASCOT.celebrating,
-};
-
-const showcases: Showcase[] = [
-  {
-    key: "today",
-    icon: "dashboard",
-    accent: "var(--brand-lime)",
-    src: SCREENSHOTS.today,
-    index: "01",
-  },
-  {
-    key: "aiScan",
-    icon: "sparkles",
-    accent: "var(--brand-purple)",
-    src: SCREENSHOTS.aiScan,
-    index: "02",
-  },
-  {
-    key: "fasting",
-    icon: "timer",
-    accent: "var(--brand-coral)",
-    src: SCREENSHOTS.fasting,
-    index: "03",
-  },
-  {
-    key: "recipes",
-    icon: "chef",
-    accent: "var(--brand-lime)",
-    src: SCREENSHOTS.recipes,
-    index: "04",
-  },
-  {
-    key: "progressCalories",
-    icon: "chart",
-    accent: "var(--nutri-calories)",
-    src: SCREENSHOTS.progressCalories,
-    index: "05",
-  },
-  {
-    key: "progressWeight",
-    icon: "trending",
-    accent: "var(--brand-purple)",
-    src: SCREENSHOTS.progressWeight,
-    index: "06",
-  },
-  {
-    key: "foodSearch",
-    icon: "apple",
-    accent: "var(--nutri-carbs)",
-    src: SCREENSHOTS.foodSearch,
-    index: "07",
-  },
-  {
-    key: "foodDetails",
-    icon: "target",
-    accent: "var(--nutri-protein)",
-    src: SCREENSHOTS.foodDetails,
-    index: "08",
-  },
-];
-
-const compacts: Compact[] = [
-  { key: "logging", icon: "apple", accent: "var(--nutri-carbs)" },
-  { key: "water", icon: "droplet", accent: "var(--nutri-water)" },
-  { key: "macros", icon: "chart", accent: "var(--nutri-protein)" },
-  { key: "watch", icon: "watch", accent: "var(--brand-purple)" },
-  { key: "coach", icon: "coach", accent: "var(--brand-coral)" },
-  { key: "sync", icon: "sync", accent: "var(--nutri-water)" },
-];
+const rows = [
+  { key: "scan", num: "01", reverse: false, shots: ["02-add-food", "03-food-detail", "01-today"], up: [1] },
+  { key: "progress", num: "02", reverse: true, shots: ["08-progress", "09-scale", "07-fasting"], up: [1] },
+  { key: "gym", num: "03", reverse: false, shots: ["04-plan", "05-set", "06-rest", "10-interval"], up: [1, 3] },
+] as const;
 
 export async function Features() {
   const t = await getTranslations("features");
+  const locale = await getLocale();
 
   return (
-    <section id="features" className="section scroll-mt-24">
-      <div>
-        <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">{t("title")}</h2>
-          <p className="mt-2 text-base text-muted sm:text-lg">{t("subtitle")}</p>
-        </div>
+    <section id="features" className="scroll-mt-20 py-24">
+      <div className="wrap">
+        <ScrollReveal className="center">
+          <div className="eyebrow">{t("eyebrow")}</div>
+          <h2 className="display h2">
+            {t("titleA")} <span className="grad-text">{t("titleB")}</span>
+          </h2>
+          <p className="lead">{t("subtitle")}</p>
+        </ScrollReveal>
 
-        <VibeBanner variant="features" className="mt-8" />
-
-        <div className="mt-10 flex flex-col gap-8 sm:gap-10">
-          {showcases.map((feature, index) => (
-            <FeatureShowcaseCard
-              key={feature.key}
-              index={index}
-              indexLabel={feature.index}
-              eyebrow={showcaseEyebrow[feature.key]}
-              icon={feature.icon}
-              accent={feature.accent}
-              src={feature.src}
-              title={t(`items.${feature.key}.name`)}
-              description={t(`items.${feature.key}.description`)}
-              mascotSrc={showcaseMascot[feature.key]}
-              peekMessage={t(`peek.${feature.key}`)}
-            />
-          ))}
-        </div>
-
-        <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {compacts.map((feature, index) => (
-            <ScrollReveal key={feature.key} delay={index * 50}>
-              <article className="card-elevated flex gap-3 p-4">
-                {feature.key === "coach" ? (
-                  <Image
-                    src={MASCOT.encouraging}
-                    alt=""
-                    width={56}
-                    height={56}
-                    className="h-14 w-14 shrink-0 object-contain"
-                  />
-                ) : (
-                  <BrandIcon name={feature.icon} accent={feature.accent} size="sm" />
-                )}
-                <div className="min-w-0">
-                  <h3 className="text-sm font-semibold leading-snug">
-                    {t(`items.${feature.key}.name`)}
-                  </h3>
-                  <p className="mt-1 text-xs leading-relaxed text-muted">
-                    {t(`items.${feature.key}.description`)}
-                  </p>
+        {rows.map((row) => {
+          const points = t.raw(`rows.${row.key}.points`) as string[];
+          const alts = t.raw(`rows.${row.key}.alts`) as string[];
+          return (
+            <div key={row.key} className={`frow${row.reverse ? " rev" : ""}`}>
+              <ScrollReveal className="ftxt">
+                <div className="num">{row.num}</div>
+                <div className="eyebrow">{t(`rows.${row.key}.eyebrow`)}</div>
+                <h3 className="display">
+                  {t(`rows.${row.key}.title`)}{" "}
+                  <span className="grad-text">{t(`rows.${row.key}.highlight`)}</span>
+                </h3>
+                <p className="lead">{t(`rows.${row.key}.lead`)}</p>
+                <ul className="pts">
+                  {points.map((p) => (
+                    <li key={p}>{p}</li>
+                  ))}
+                </ul>
+              </ScrollReveal>
+              <ScrollReveal delay={120}>
+                <div className="stage">
+                  <div className="strip">
+                    {row.shots.map((shot, i) => (
+                      <PhoneShot
+                        key={shot}
+                        className={(row.up as readonly number[]).includes(i) ? "up" : ""}
+                        src={appShot(locale, shot)}
+                        alt={alts[i] ?? ""}
+                      />
+                    ))}
+                  </div>
                 </div>
-              </article>
-            </ScrollReveal>
-          ))}
-        </div>
+              </ScrollReveal>
+            </div>
+          );
+        })}
       </div>
     </section>
   );

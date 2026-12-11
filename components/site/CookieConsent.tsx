@@ -65,7 +65,7 @@ export function CookieConsent() {
           
           <button
             onClick={handleDismiss}
-            className="brand-gradient w-full rounded-full px-4 py-2 text-sm font-medium text-white shadow-md transition hover:opacity-90 hover:shadow-lg active:scale-[0.98]"
+            className="btn-volt w-full !py-2 text-sm"
           >
             {t("accept")}
           </button>

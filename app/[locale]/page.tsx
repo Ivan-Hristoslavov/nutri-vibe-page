@@ -2,10 +2,10 @@ import { setRequestLocale } from "next-intl/server";
 
 import { StructuredData } from "@/components/seo/structured-data";
 import { Hero } from "@/components/sections/Hero";
-import { SocialProof } from "@/components/sections/SocialProof";
+import { Marquee } from "@/components/sections/Marquee";
 import { Features } from "@/components/sections/Features";
-import { HowItWorks } from "@/components/sections/HowItWorks";
-import { PricingSection } from "@/components/sections/PricingSection";
+import { WatchSection } from "@/components/sections/WatchSection";
+import { Pricing } from "@/components/sections/Pricing";
 import { Faq } from "@/components/sections/Faq";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { type Locale } from "@/i18n/routing";
@@ -23,10 +23,10 @@ export default async function HomePage({ params }: PageProps) {
     <>
       <StructuredData data={structuredData} />
       <Hero />
-      <SocialProof />
+      <Marquee />
       <Features />
-      <HowItWorks />
-      <PricingSection />
+      <WatchSection />
+      <Pricing />
       <Faq />
       <FinalCta />
     </>

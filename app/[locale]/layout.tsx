@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
@@ -14,14 +14,24 @@ import { type Locale, locales } from "@/i18n/routing";
 import { VercelInsights } from "@/components/analytics/vercel-insights";
 import { buildSiteMetadata } from "@/lib/seo";
 
-const geistSans = Geist({
-  subsets: ["latin"],
-  variable: "--font-geist-sans",
+const bodyFont = localFont({
+  src: [
+    { path: "../fonts/SofiaSans-Regular.ttf", weight: "400", style: "normal" },
+    { path: "../fonts/SofiaSans-SemiBold.ttf", weight: "600", style: "normal" },
+    { path: "../fonts/SofiaSans-Bold.ttf", weight: "700", style: "normal" },
+    { path: "../fonts/SofiaSans-ExtraBold.ttf", weight: "800", style: "normal" },
+    { path: "../fonts/SofiaSans-Black.ttf", weight: "900", style: "normal" },
+  ],
+  variable: "--font-body",
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  subsets: ["latin"],
-  variable: "--font-geist-mono",
+const displayFont = localFont({
+  src: "../fonts/SofiaSansExtraCondensed-BlackItalic.ttf",
+  weight: "900",
+  style: "italic",
+  variable: "--font-display",
+  display: "swap",
 });
 
 type LayoutParams = { params: Promise<{ locale: string }> };
@@ -56,7 +66,7 @@ export default async function LocaleLayout({
 
   return (
     <html
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${bodyFont.variable} ${displayFont.variable} h-full antialiased`}
       lang={locale}
       suppressHydrationWarning
     >

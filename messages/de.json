@@ -16,20 +16,20 @@
     "openMenu": "Menü öffnen",
     "closeMenu": "Menü schließen",
     "scrollToTop": "Nach oben",
-    "scrollToTopShort": "Hoch"
+    "scrollToTopShort": "Hoch",
+    "watch": "Apple Watch"
   },
   "hero": {
-    "badge": "KI-gestützte Ernährung",
-    "title": "Der",
-    "highlight": "KI-Lebensmittelscanner",
-    "titleEnd": ", der Kalorien für dich zählt",
-    "subtitle": "Mach ein Foto und erhalte sofort Kalorien und Makros. NutriVibe verfolgt deine Mahlzeiten, Wasser und Fasten — mit einem KI-Coach, der dich wirklich versteht.",
+    "badge": "KI-Essensscanner · iPhone & Apple Watch",
+    "titleA": "Iss klug.",
+    "titleB": "Trainier hart.",
+    "subtitle": "Foto machen und in Sekunden Kalorien und Makros erhalten. Wasser, Fasten, Gewicht und Training im Blick — mit einem KI-Coach, der dich auf Kurs hält.",
     "ctaPrimary": "Im App Store laden",
-    "ctaSecondary": "So funktioniert's",
-    "trust": "Beliebt bei gesundheitsbewussten Menschen weltweit",
-    "ratingLabel": "4,9 Durchschnittsbewertung",
-    "screenshotAlt": "NutriVibe Today-Dashboard mit Kalorien, Makros und Hydration",
-    "motivation": "Du schaffst das! 💪"
+    "ctaSecondary": "Das steckt drin",
+    "screenshotAlt": "NutriVibe Heute-Übersicht mit Kalorien, Makros und Fasten",
+    "chipKcal": "kcal heute übrig",
+    "chipFast": "Fasten · 16:8",
+    "h1Keyword": "KI-Essensscanner und Kalorienzähler für iPhone"
   },
   "socialProof": {
     "ratingValue": "4,9",
@@ -40,96 +40,59 @@
     "languagesLabel": "Unterstützte Sprachen"
   },
   "features": {
-    "title": "Alles, was du für gute Ernährung brauchst",
-    "subtitle": "Leistungsstarkes Tracking, ganz mühelos — damit gesunde Gewohnheiten endlich bleiben.",
-    "peek": {
-      "today": "Alles in Today ✨",
-      "aiScan": "Foto & Log 📸",
-      "fasting": "Im Blick ⏱️",
-      "recipes": "Für dich 🥗",
-      "progressCalories": "Trends sehen 📈",
-      "progressWeight": "Dein Weg 💪",
-      "foodSearch": "Essen finden 🔍",
-      "foodDetails": "Alle Fakten 🧪"
-    },
-    "items": {
-      "today": {
-        "name": "Deine Ernährung auf einen Blick",
-        "description": "Kalorienring, Makros, Hydration und Fasten in einem ruhigen Today-Dashboard."
-      },
-      "logging": {
-        "name": "Smartes Lebensmittel-Logging",
-        "description": "Erfasse Mahlzeiten in Sekunden mit der riesigen Open-Food-Facts-Datenbank und integriertem Barcode-Scanner."
-      },
-      "aiScan": {
-        "name": "KI-Lebensmittelscanner",
-        "description": "Foto der Mahlzeit für sofortige Kalorien und Makros. 1 KI-Credit pro Scan (im AI-Pro-Kontingent: 100/Monat)."
-      },
-      "water": {
-        "name": "Wasser-Tracking",
-        "description": "Erreiche tägliche Hydrationsziele mit schnellem Hinzufügen, synchronisiert mit Apple Health."
-      },
-      "macros": {
-        "name": "Makro- & Kalorienziele",
-        "description": "Erhalte einen personalisierten Makrorechner mit täglichen Zielen für Protein, Kohlenhydrate und Fett."
-      },
-      "fasting": {
-        "name": "Intervallfasten",
-        "description": "Nutze flexible Fastenpläne mit Live-Timer und Einblicken in die Stoffwechselphasen."
+    "eyebrow": "Alles in einem Puls",
+    "titleA": "Gebaut für",
+    "titleB": "Tempo.",
+    "subtitle": "Essen, Fortschritt und Training in einer ruhigen App.",
+    "rows": {
+      "scan": {
+        "eyebrow": "Scannen & loggen",
+        "title": "Essen loggen in",
+        "highlight": "Sekunden.",
+        "lead": "Foto machen, Barcode scannen oder Millionen Lebensmittel durchsuchen. Kalorien, Makros und Portionen siehst du vor dem Hinzufügen.",
+        "points": [
+          "KI-Foto, Barcode und Textsuche",
+          "Makros und Nutri-Score pro Portion",
+          "Verbleibende kcal immer im Blick"
+        ],
+        "alts": [
+          "Lebensmittel hinzufügen",
+          "Lebensmitteldetails mit Makros",
+          "Heute-Übersicht"
+        ]
       },
       "progress": {
-        "name": "Fortschritt & Körper-Tracking",
-        "description": "Verfolge Gewicht und Maße mit klaren Diagrammen im Apple-Stil und Apple-Health-Sync."
+        "eyebrow": "Fortschritt",
+        "title": "Sieh das",
+        "highlight": "große Ganze.",
+        "lead": "Kalorien vs. Ziel, Gewichtstrend, Serien und Fasten — Woche, Monat oder Jahr an einem Ort.",
+        "points": [
+          "Tage im Ziel und Serienzähler",
+          "Gewichtsskala mit klarer Ziellinie",
+          "Fastenphasen mit Live-Timer"
+        ],
+        "alts": [
+          "Fortschrittsdiagramme",
+          "Gewichtsskala",
+          "Fasten-Timer"
+        ]
       },
-      "recipes": {
-        "name": "Rezepte & KI-Vorschläge",
-        "description": "Rezepte mit Pro. KI-Vorschlag: Wunsch beschreiben → Datenbanksuche (0 Credits) oder komplettes Rezept generieren (1 Credit)."
-      },
-      "progressCalories": {
-        "name": "Kalorientrends",
-        "description": "Linien- und Balkendiagramme für die tägliche Aufnahme vs. Ziel."
-      },
-      "progressWeight": {
-        "name": "Gewichtsverlauf",
-        "description": "Gewicht über Wochen mit Ziellinie und Apple-Health-Sync."
-      },
-      "foodSearch": {
-        "name": "Suchen & loggen",
-        "description": "Open Food Facts, Barcode, Mahlzeit-Filter — Essen in Sekunden hinzufügen."
-      },
-      "foodDetails": {
-        "name": "Lebensmittel-Details",
-        "description": "Nutri-Score, Makros pro Portion, Portionen und Vibe-Tipps vor dem Loggen."
-      },
-      "watch": {
-        "name": "Apple-Watch-App",
-        "description": "Erfasse Wasser, starte Fasten und prüfe deinen Tag direkt vom Handgelenk."
-      },
-      "coach": {
-        "name": "Vibe KI-Coach",
-        "description": "Ein motivierendes Maskottchen, das deine Gewohnheiten liest und in klare nächste Schritte verwandelt."
-      },
-      "sync": {
-        "name": "Cloud-Sync",
-        "description": "Deine Daten bleiben sicher auf all deinen Geräten synchronisiert."
-      }
-    }
-  },
-  "howItWorks": {
-    "title": "Gesunde Gewohnheiten in drei Schritten",
-    "subtitle": "Starte heute und sieh schon in der ersten Woche Fortschritte.",
-    "steps": {
-      "one": {
-        "title": "Ziele festlegen",
-        "description": "Nenne NutriVibe dein Ziel und deine Vorlieben. Wir erstellen deinen persönlichen Kalorien- und Makroplan."
-      },
-      "two": {
-        "title": "Mit KI erfassen",
-        "description": "Foto machen, Barcode scannen oder suchen. Eine Mahlzeit zu erfassen dauert nur Sekunden."
-      },
-      "three": {
-        "title": "Fortschritt beobachten",
-        "description": "Sieh klare Trends, halte deine Serie und lass Vibe dich jeden Tag motivieren."
+      "gym": {
+        "eyebrow": "Gym",
+        "title": "Trainiere mit",
+        "highlight": "Plan.",
+        "lead": "Folge deinem Wochenplan, logge jeden Satz und lass den Timer Pausen und HIIT-Runden steuern.",
+        "points": [
+          "Wochenplan mit Mahlzeiten und Training",
+          "Satz für Satz: Wdh., Gewicht, Pause",
+          "HIIT-Timer für Belastung und Pause"
+        ],
+        "alts": [
+          "Trainingsplan",
+          "Satz loggen",
+          "Pausen-Timer",
+          "HIIT-Intervall-Timer"
+        ]
       }
     }
   },
@@ -185,7 +148,13 @@
         "100 KI-Credits/Monat (Pool, nicht unbegrenzt)",
         "Danach: Scan-Pakete oder neuer Monat"
       ]
-    }
+    },
+    "packs": {
+      "title": "Scan-Pakete",
+      "body": "Laufen nie ab. Für Free und Pro, wenn du mehr KI brauchst.",
+      "unit": "Scans"
+    },
+    "trial": "1 Woche kostenlos testen beim ersten Abo"
   },
   "faq": {
     "title": "Häufig gestellte Fragen",
@@ -217,25 +186,8 @@
       }
     }
   },
-  "vibe": {
-    "name": "Vibe",
-    "floats": {
-      "heroLeft": "Hey — etwas loggen? 🌱",
-      "heroRight": "Du schaffst das! 💪",
-      "heroPeek": "Dein Tag auf einen Blick ✨",
-      "social": "Kleine Siege zählen 🌟",
-      "featuresSide": "Keine Idee, was du essen sollst?",
-      "howItWorksSide": "Starte mit einer Mahlzeit heute 🍽️"
-    },
-    "howItWorks": "Hey — etwas loggen? 🌱",
-    "features": "Probier AI Suggest bei Rezepten 🥗",
-    "pricing": "Wähl deinen Plan ✨",
-    "faq": "Frag ruhig — in der App bin ich auch da.",
-    "finalCta": "Weiter so! 🎉",
-    "footer": "Stolz auf dich. Erhol dich. 🌟"
-  },
   "finalCta": {
-    "title": "Beginne heute dein gesündestes Kapitel",
+    "title": "Finde deinen Vibe.",
     "subtitle": "Lade NutriVibe kostenlos und lass deinen KI-Coach kleine Erfolge in dauerhafte Gewohnheiten verwandeln.",
     "cta": "Im App Store laden"
   },
@@ -250,10 +202,16 @@
       "pricing": "Preise",
       "faq": "FAQ",
       "privacy": "Datenschutz",
-      "terms": "Nutzungsbedingungen"
+      "terms": "Nutzungsbedingungen",
+      "watch": "Apple Watch"
     },
     "languageHeading": "Sprache",
-    "rights": "Alle Rechte vorbehalten."
+    "rights": "Alle Rechte vorbehalten.",
+    "ctaA": "Bereit, den",
+    "ctaB": "Puls zu spüren?",
+    "platforms": "Gemacht für iPhone und Apple Watch",
+    "trademark": "Apple und App Store sind Marken von Apple Inc.",
+    "availability": "Im App Store für iPhone und Apple Watch erhältlich."
   },
   "legal": {
     "backHome": "Zurück zur Startseite",
@@ -302,5 +260,27 @@
     "description": "Wir verwenden datenschutzfreundliche Analysen zur Verbesserung deiner Erfahrung. Es werden keine personenbezogenen Daten gesammelt oder weitergegeben.",
     "learnMore": "Mehr erfahren",
     "accept": "Verstanden"
+  },
+  "marquee": [
+    "KI-Scan",
+    "Makros",
+    "Fasten",
+    "Gym-Timer",
+    "Wiegen",
+    "Apple Watch",
+    "Fortschritt"
+  ],
+  "watch": {
+    "eyebrow": "Apple Watch",
+    "titleA": "Dein Tag,",
+    "titleB": "am Handgelenk.",
+    "lead": "Alles zwischen Mahlzeiten und Sätzen — ohne das Handy zu zücken.",
+    "captions": {
+      "today": "Heute",
+      "add": "Schnell hinzufügen",
+      "fasting": "Fasten",
+      "timer": "Gym-Timer",
+      "water": "Wasser"
+    }
   }
 }

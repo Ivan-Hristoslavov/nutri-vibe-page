@@ -16,20 +16,20 @@
     "openMenu": "Deschide meniul",
     "closeMenu": "Închide meniul",
     "scrollToTop": "Înapoi sus",
-    "scrollToTopShort": "Sus"
+    "scrollToTopShort": "Sus",
+    "watch": "Apple Watch"
   },
   "hero": {
-    "badge": "Nutriție cu inteligență artificială",
-    "title": "",
-    "highlight": "Scanerul alimente AI",
-    "titleEnd": "care numără caloriile pentru tine",
-    "subtitle": "Fă o poză și primești instant calorii și macro. NutriVibe îți urmărește mesele, apa și postul — cu un antrenor AI care chiar te înțelege.",
+    "badge": "Scanner AI pentru mâncare · iPhone și Apple Watch",
+    "titleA": "Mănâncă inteligent.",
+    "titleB": "Antrenează-te serios.",
+    "subtitle": "Fă o poză și primești calorii și macronutrienți în câteva secunde. Urmărești apa, postul, greutatea și antrenamentele — cu un coach AI care te ține pe drumul bun.",
     "ctaPrimary": "Descarcă din App Store",
-    "ctaSecondary": "Vezi cum funcționează",
-    "trust": "Apreciat de oameni atenți la sănătate din întreaga lume",
-    "ratingLabel": "Evaluare medie 4,9",
-    "screenshotAlt": "NutriVibe — ecranul Today cu calorii, macro și hidratare",
-    "motivation": "Poți reuși! 💪"
+    "ctaSecondary": "Vezi ce găsești înăuntru",
+    "screenshotAlt": "Tabloul Azi din NutriVibe cu calorii, macro și post",
+    "chipKcal": "kcal rămase azi",
+    "chipFast": "post · 16:8",
+    "h1Keyword": "scanner AI pentru mâncare și contor de calorii pentru iPhone"
   },
   "socialProof": {
     "ratingValue": "4,9",
@@ -40,96 +40,59 @@
     "languagesLabel": "Limbi acceptate"
   },
   "features": {
-    "title": "Tot ce ai nevoie ca să mănânci sănătos",
-    "subtitle": "Urmărire puternică, dar fără efort — ca obiceiurile sănătoase să rămână în sfârșit.",
-    "peek": {
-      "today": "Tot în Today ✨",
-      "aiScan": "Foto & log 📸",
-      "fasting": "Sub control ⏱️",
-      "recipes": "Pentru tine 🥗",
-      "progressCalories": "Vezi trenduri 📈",
-      "progressWeight": "Drumul tău 💪",
-      "foodSearch": "Găsește mâncare 🔍",
-      "foodDetails": "Detalii complete 🧪"
-    },
-    "items": {
-      "today": {
-        "name": "Nutriția ta dintr-o privire",
-        "description": "Inel de calorii, macro, hidratare și post într-un dashboard Today liniștit."
-      },
-      "logging": {
-        "name": "Înregistrare inteligentă a meselor",
-        "description": "Înregistrează mesele în câteva secunde cu baza de date Open Food Facts și scanerul de coduri de bare integrat."
-      },
-      "aiScan": {
-        "name": "Scaner alimente AI",
-        "description": "Fotografiază masa pentru calorii și macro instant. 1 credit AI per scanare (în pool-ul de 100/lună la AI Pro)."
-      },
-      "water": {
-        "name": "Urmărirea apei",
-        "description": "Atinge obiectivele zilnice de hidratare cu adăugare rapidă, sincronizată cu Apple Health."
-      },
-      "macros": {
-        "name": "Obiective de macro și calorii",
-        "description": "Primești un calculator personalizat de macro cu ținte zilnice pentru proteine, carbohidrați și grăsimi."
-      },
-      "fasting": {
-        "name": "Post intermitent",
-        "description": "Urmează planuri flexibile de post cu cronometru live și informații despre etapele metabolice."
+    "eyebrow": "Totul într-un puls",
+    "titleA": "Făcut să fie",
+    "titleB": "rapid.",
+    "subtitle": "Mâncare, progres și antrenament într-o singură aplicație liniștită.",
+    "rows": {
+      "scan": {
+        "eyebrow": "Scanare și jurnal",
+        "title": "Înregistrează mâncarea în",
+        "highlight": "secunde.",
+        "lead": "Fă o poză, scanează un cod de bare sau caută printre milioane de alimente. Vezi caloriile, macro și porțiile înainte să adaugi.",
+        "points": [
+          "Poză AI, cod de bare și căutare text",
+          "Macro și Nutri-Score pe porție",
+          "Kcal rămase azi, mereu la vedere"
+        ],
+        "alts": [
+          "Ecran Adaugă mâncare",
+          "Detalii aliment cu macro",
+          "Tabloul Azi"
+        ]
       },
       "progress": {
-        "name": "Progres și măsurători",
-        "description": "Urmărește greutatea și măsurătorile cu grafice clare în stil Apple și sincronizare cu Apple Health."
+        "eyebrow": "Progres",
+        "title": "Vezi",
+        "highlight": "imaginea completă.",
+        "lead": "Calorii față de țintă, tendința greutății, serii și post — săptămână, lună sau an, într-un singur loc.",
+        "points": [
+          "Zile în țintă și contor de serie",
+          "Cântar cu linie clară către țintă",
+          "Etape de post cu cronometru live"
+        ],
+        "alts": [
+          "Grafice de progres",
+          "Cântar de greutate",
+          "Cronometru de post"
+        ]
       },
-      "recipes": {
-        "name": "Rețete și AI Suggest",
-        "description": "Rețete cu Pro. AI Suggest: descrii ce vrei → căutare în bază (0 credite) sau rețetă AI completă (1 credit)."
-      },
-      "progressCalories": {
-        "name": "Trenduri calorice",
-        "description": "Grafice linie și bare pentru aportul zilnic față de obiectiv."
-      },
-      "progressWeight": {
-        "name": "Urmărire greutate",
-        "description": "Greutate în timp, linie de obiectiv și sincronizare Apple Health."
-      },
-      "foodSearch": {
-        "name": "Caută și loghează",
-        "description": "Open Food Facts, cod de bare, filtru pe masă — adaugă rapid."
-      },
-      "foodDetails": {
-        "name": "Detalii aliment",
-        "description": "Nutri-Score, macro pe porție, porții și sfaturi Vibe înainte de log."
-      },
-      "watch": {
-        "name": "Aplicație Apple Watch",
-        "description": "Înregistrează apa, pornește postul și verifică-ți ziua direct de pe încheietură."
-      },
-      "coach": {
-        "name": "Antrenor AI Vibe",
-        "description": "O mascotă motivantă care îți citește obiceiurile și le transformă în pași clari de urmat."
-      },
-      "sync": {
-        "name": "Sincronizare în cloud",
-        "description": "Datele tale rămân sincronizate în siguranță pe toate dispozitivele tale."
-      }
-    }
-  },
-  "howItWorks": {
-    "title": "Obiceiuri sănătoase în trei pași",
-    "subtitle": "Începe azi și vezi progresul încă din prima săptămână.",
-    "steps": {
-      "one": {
-        "title": "Stabilește-ți obiectivele",
-        "description": "Spune-i NutriVibe obiectivul și preferințele tale. Construim planul tău personalizat de calorii și macro."
-      },
-      "two": {
-        "title": "Înregistrează cu AI",
-        "description": "Fă o poză, scanează un cod de bare sau caută. Înregistrarea unei mese durează doar câteva secunde."
-      },
-      "three": {
-        "title": "Urmărește-ți progresul",
-        "description": "Vezi tendințe clare, păstrează-ți seria și lasă Vibe să te motiveze în fiecare zi."
+      "gym": {
+        "eyebrow": "Sală",
+        "title": "Antrenează-te după",
+        "highlight": "un plan.",
+        "lead": "Urmează planul săptămânal, notează fiecare set și lasă cronometrul să conducă pauzele și rundele HIIT.",
+        "points": [
+          "Plan săptămânal cu mese și antrenamente",
+          "Set cu set: repetări, greutate, pauză",
+          "Cronometru HIIT pentru efort și pauză"
+        ],
+        "alts": [
+          "Plan de antrenament",
+          "Înregistrare set",
+          "Cronometru de pauză",
+          "Cronometru HIIT"
+        ]
       }
     }
   },
@@ -185,7 +148,13 @@
         "100 credite AI/lună (pool comun, nu nelimitat)",
         "După epuizare: pachete scan sau luna următoare"
       ]
-    }
+    },
+    "packs": {
+      "title": "Pachete de scanări",
+      "body": "Nu expiră. Pentru Free și Pro, când ai nevoie de mai mult AI.",
+      "unit": "scanări"
+    },
+    "trial": "1 săptămână gratuită la primul abonament"
   },
   "faq": {
     "title": "Întrebări frecvente",
@@ -217,25 +186,8 @@
       }
     }
   },
-  "vibe": {
-    "name": "Vibe",
-    "floats": {
-      "heroLeft": "Hei — loghezi ceva? 🌱",
-      "heroRight": "Poți reuși! 💪",
-      "heroPeek": "Ziua ta dintr-o privire ✨",
-      "social": "Victoriile mici contează 🌟",
-      "featuresSide": "Nu știi ce să mănânci?",
-      "howItWorksSide": "Începe cu o masă azi 🍽️"
-    },
-    "howItWorks": "Hei — loghezi ceva? 🌱",
-    "features": "Încearcă AI Suggest la Rețete 🥗",
-    "pricing": "Alege planul potrivit ✨",
-    "faq": "Întreabă — sunt și în aplicație.",
-    "finalCta": "Continuă! 🎉",
-    "footer": "Mândru de tine. Odihnește-te. 🌟"
-  },
   "finalCta": {
-    "title": "Începe azi cel mai sănătos capitol al tău",
+    "title": "Găsește-ți vibe-ul.",
     "subtitle": "Descarcă NutriVibe gratuit și lasă antrenorul AI să transforme micile victorii în obiceiuri de durată.",
     "cta": "Descarcă din App Store"
   },
@@ -250,10 +202,16 @@
       "pricing": "Prețuri",
       "faq": "Întrebări",
       "privacy": "Politica de confidențialitate",
-      "terms": "Termeni și condiții"
+      "terms": "Termeni și condiții",
+      "watch": "Apple Watch"
     },
     "languageHeading": "Limbă",
-    "rights": "Toate drepturile rezervate."
+    "rights": "Toate drepturile rezervate.",
+    "ctaA": "Gata să simți",
+    "ctaB": "pulsul?",
+    "platforms": "Creat pentru iPhone și Apple Watch",
+    "trademark": "Apple și App Store sunt mărci ale Apple Inc.",
+    "availability": "Disponibil în App Store pentru iPhone și Apple Watch."
   },
   "legal": {
     "backHome": "Înapoi la pagina principală",
@@ -302,5 +260,27 @@
     "description": "Folosim analize prietenoase cu confidențialitatea pentru a îmbunătăți experiența ta. Nu colectăm sau partajăm date personale.",
     "learnMore": "Află mai multe",
     "accept": "Am înțeles"
+  },
+  "marquee": [
+    "Scan AI",
+    "Macro",
+    "Post",
+    "Cronometru sală",
+    "Cântărire",
+    "Apple Watch",
+    "Progres"
+  ],
+  "watch": {
+    "eyebrow": "Apple Watch",
+    "titleA": "Ziua ta,",
+    "titleB": "la încheietură.",
+    "lead": "Tot ce îți trebuie între mese și seturi — fără să scoți telefonul.",
+    "captions": {
+      "today": "Azi",
+      "add": "Adăugare rapidă",
+      "fasting": "Post",
+      "timer": "Cronometru sală",
+      "water": "Apă"
+    }
   }
 }

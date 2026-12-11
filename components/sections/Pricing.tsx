@@ -2,175 +2,121 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { Button, Chip } from "@heroui/react";
 
-import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import { AppStoreLink } from "@/components/analytics/app-store-link";
-import { IconCheck } from "@/components/ui/brand-icon";
-
-function FeatureCheck({ featured = false }: { featured?: boolean }) {
-  return (
-    <span
-      className={`mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${
-        featured ? "text-[#04210f]" : "text-[var(--brand-lime)]"
-      }`}
-      style={{
-        background: featured
-          ? "linear-gradient(135deg, var(--brand-lime), var(--brand-purple))"
-          : "color-mix(in srgb, var(--brand-lime) 20%, transparent)",
-      }}
-      aria-hidden
-    >
-      <IconCheck size={12} strokeWidth={2.5} />
-    </span>
-  );
-}
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
+import { splitLast } from "@/lib/media";
 
 export function Pricing() {
   const t = useTranslations("pricing");
+  const nav = useTranslations("nav");
   const [yearly, setYearly] = useState(true);
+  const [titleA, titleB] = splitLast(t("title"));
 
-  const freeFeatures = t.raw("free.features") as string[];
-  const proFeatures = t.raw("pro.features") as string[];
-  const aiProFeatures = t.raw("aiPro.features") as string[];
+  const free = t.raw("free.features") as string[];
+  const pro = t.raw("pro.features") as string[];
+  const ai = t.raw("aiPro.features") as string[];
+  const per = yearly ? t("perYear") : t("perMonth");
 
   return (
-    <section id="pricing" className="section scroll-mt-24">
-      <div className="mx-auto max-w-2xl text-center">
-        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">{t("title")}</h2>
-        <p className="mt-3 text-lg text-muted">{t("subtitle")}</p>
-      </div>
-
-      <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-        <div className="inline-flex items-center rounded-full border border-border bg-surface p-1 shadow-sm">
-          <Button
-            variant={yearly ? "ghost" : "primary"}
-            size="sm"
-            className="rounded-full px-4"
-            onPress={() => setYearly(false)}
-          >
-            {t("monthly")}
-          </Button>
-          <Button
-            variant={yearly ? "primary" : "ghost"}
-            size="sm"
-            className="rounded-full px-4"
-            onPress={() => setYearly(true)}
-          >
-            {t("yearly")}
-          </Button>
-        </div>
-        <Chip color="success" variant="soft" size="sm">
-          {t("saveBadge")}
-        </Chip>
-      </div>
-
-      <div className="pricing-grid mt-10">
-        <ScrollReveal className="pricing-grid-item h-full" delay={0}>
-          <article className="pricing-card h-full">
-            <h3 className="text-lg font-bold">{t("free.name")}</h3>
-            <div className="mt-4 flex items-end gap-1">
-              <span className="text-4xl font-extrabold tracking-tight">{t("free.price")}</span>
-              <span className="pb-1 text-sm text-muted">{t("free.period")}</span>
-            </div>
-            <ul className="mt-6 flex-1 space-y-3 text-sm">
-              {freeFeatures.map((feature) => (
-                <li key={feature} className="flex gap-2.5 text-foreground/90">
-                  <FeatureCheck />
-                  <span>{feature}</span>
-                </li>
-              ))}
-            </ul>
-            <AppStoreLink
-              location="pricing_free"
-              className="btn-outline mt-8 w-full sm:mt-auto"
-            >
-              {t("free.cta")}
-            </AppStoreLink>
-          </article>
+    <section id="pricing" className="scroll-mt-20 py-20">
+      <div className="wrap">
+        <ScrollReveal className="center">
+          <div className="eyebrow">{nav("pricing")}</div>
+          <h2 className="display h2">
+            {titleA} <span className="grad-text">{titleB}</span>
+          </h2>
+          <p className="lead">{t("subtitle")}</p>
+          <div className="bill" role="group">
+            <button type="button" aria-pressed={!yearly} onClick={() => setYearly(false)}>
+              {t("monthly")}
+            </button>
+            <button type="button" aria-pressed={yearly} onClick={() => setYearly(true)}>
+              {t("yearly")}
+            </button>
+          </div>
+          {yearly ? <p className="trial mt-3">{t("saveBadge")}</p> : null}
         </ScrollReveal>
 
-        <ScrollReveal className="pricing-grid-item h-full" delay={80}>
-          <article className="pricing-card h-full">
-            <h3 className="text-lg font-bold">{t("pro.name")}</h3>
-            <p className="mt-1.5 text-sm text-muted">
-              {yearly ? t("pro.billingYearly") : t("pro.billingMonthly")}
-            </p>
-            <div className="mt-4 flex items-end gap-1">
-              <span className="text-4xl font-extrabold tracking-tight">
-                {yearly ? t("pro.priceYearly") : t("pro.priceMonthly")}
-              </span>
-              <span className="pb-1 text-sm text-muted">
-                {yearly ? t("perYear") : t("perMonth")}
-              </span>
-            </div>
-            <ul className="mt-6 flex-1 space-y-3 text-sm">
-              {proFeatures.map((feature) => (
-                <li key={feature} className="flex gap-2.5 text-foreground/90">
-                  <FeatureCheck />
-                  <span>{feature}</span>
-                </li>
-              ))}
-            </ul>
-            <AppStoreLink
-              location="pricing_pro"
-              className="btn-outline mt-8 w-full sm:mt-auto"
-            >
-              {t("subscribeCta")}
-            </AppStoreLink>
-          </article>
-        </ScrollReveal>
-
-        <ScrollReveal
-          className="pricing-grid-item pricing-grid-item--featured h-full"
-          delay={160}
-        >
-          <article className="relative flex h-full flex-col overflow-hidden rounded-3xl p-[2px] lg:-mt-1 lg:mb-1">
-            <div aria-hidden className="brand-ring absolute inset-0 rounded-3xl" />
-            <div className="pricing-card pricing-card-featured relative flex h-full flex-col rounded-[calc(1.5rem-2px)] border-0 p-6 sm:p-7">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h3 className="text-lg font-bold">{t("aiPro.name")}</h3>
-                <Chip color="accent" variant="soft" size="sm">
-                  {t("mostPopular")}
-                </Chip>
+        <div className="plans">
+          <ScrollReveal className="flex">
+            <article className="plan w-full">
+              <h3 className="display">{t("free.name")}</h3>
+              <div className="price">
+                {t("free.price")} <small>{t("free.period")}</small>
               </div>
-              <p className="mt-1.5 text-sm text-muted">
-                {yearly ? t("aiPro.billingYearly") : t("aiPro.billingMonthly")}
-              </p>
-              <div className="mt-4 flex items-end gap-1">
-                <span className="text-4xl font-extrabold tracking-tight">
-                  {yearly ? t("aiPro.priceYearly") : t("aiPro.priceMonthly")}
-                </span>
-                <span className="pb-1 text-sm text-muted">
-                  {yearly ? t("perYear") : t("perMonth")}
-                </span>
-              </div>
-              <ul className="mt-6 flex-1 space-y-3 text-sm">
-                {aiProFeatures.map((feature) => (
-                  <li key={feature} className="flex gap-2.5 text-foreground/90">
-                    <FeatureCheck featured />
-                    <span>{feature}</span>
-                  </li>
+              <ul>
+                {free.map((f) => (
+                  <li key={f}>{f}</li>
                 ))}
               </ul>
-              <AppStoreLink
-                location="pricing_ai"
-                className="btn-brand mt-8 w-full sm:mt-auto"
-              >
+              <AppStoreLink location="pricing_free" className="btn-ghost">
+                {t("free.cta")}
+              </AppStoreLink>
+            </article>
+          </ScrollReveal>
+
+          <ScrollReveal className="flex" delay={80}>
+            <article className="plan w-full">
+              <h3 className="display">{t("pro.name")}</h3>
+              <div className="price">
+                {yearly ? t("pro.priceYearly") : t("pro.priceMonthly")} <small>{per}</small>
+              </div>
+              <ul>
+                {pro.map((f) => (
+                  <li key={f}>{f}</li>
+                ))}
+              </ul>
+              <AppStoreLink location="pricing_pro" className="btn-ghost">
                 {t("subscribeCta")}
               </AppStoreLink>
+              <small className="trial">{t("trial")}</small>
+            </article>
+          </ScrollReveal>
+
+          <ScrollReveal className="flex" delay={160}>
+            <article className="plan pro w-full">
+              <span className="badge">{t("mostPopular")}</span>
+              <h3 className="display">{t("aiPro.name")}</h3>
+              <div className="price">
+                {yearly ? t("aiPro.priceYearly") : t("aiPro.priceMonthly")} <small>{per}</small>
+              </div>
+              <ul>
+                {ai.map((f) => (
+                  <li key={f}>{f}</li>
+                ))}
+              </ul>
+              <AppStoreLink location="pricing_ai" className="btn-volt">
+                {t("subscribeCta")}
+              </AppStoreLink>
+            </article>
+          </ScrollReveal>
+        </div>
+
+        <ScrollReveal>
+          <div className="packs">
+            <div>
+              <h4 className="display">{t("packs.title")}</h4>
+              <p>{t("packs.body")}</p>
             </div>
-          </article>
+            {[
+              ["10", "$1.99"],
+              ["30", "$4.99"],
+              ["100", "$14.99"],
+            ].map(([n, price]) => (
+              <div key={n} className="pk">
+                <b>{n}</b>
+                <span>
+                  {t("packs.unit")} · {price}
+                </span>
+              </div>
+            ))}
+          </div>
+          <p className="credits">
+            <b>{t("creditsTitle")}.</b> {t("creditsBody")} {t("recipeAiNote")} {t("footnote")}
+          </p>
         </ScrollReveal>
       </div>
-
-      <ScrollReveal className="card-elevated mx-auto mt-8 max-w-3xl space-y-3 p-6 text-sm text-muted">
-        <p className="font-semibold text-foreground">{t("creditsTitle")}</p>
-        <p>{t("creditsBody")}</p>
-        <p>{t("recipeAiNote")}</p>
-      </ScrollReveal>
-
-      <p className="mx-auto mt-6 max-w-2xl text-center text-xs text-muted">{t("footnote")}</p>
     </section>
   );
 }

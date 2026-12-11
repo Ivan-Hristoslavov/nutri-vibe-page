@@ -16,7 +16,7 @@ export function FaqAccordion() {
   const t = useTranslations("faq");
 
   return (
-    <div className="soft-card px-2 py-1 sm:px-4">
+    <div className="rounded-3xl border border-border bg-surface px-2 py-1 sm:px-5">
       <Accordion allowsMultipleExpanded className="faq-accordion">
         {items.map((item) => (
           <Accordion.Item key={item} id={item}>

@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 
 import { APP_STORE_URL, getSiteOrigin } from "@/lib/constants";
-import { SCREENSHOT_NATIVE } from "@/lib/screenshot-dimensions";
 import { locales, routing, type Locale } from "@/i18n/routing";
 
 export const SITE_NAME = "NutriVibe";
-export const OG_IMAGE_PATH = "/screenshots/nutrivibe-today.png";
+export const OG_IMAGE_PATH = "/og.jpg";
 
 export const FAQ_ITEM_KEYS = [
   "privacy",
@@ -40,10 +39,10 @@ export function openGraphImages(alt: string) {
     {
       url,
       secureUrl: url,
-      width: SCREENSHOT_NATIVE.width,
-      height: SCREENSHOT_NATIVE.height,
+      width: 1200,
+      height: 675,
       alt,
-      type: "image/png",
+      type: "image/jpeg",
     },
   ];
 }
@@ -106,6 +105,8 @@ export function buildSiteMetadata({
       "apple-itunes-app": `app-id=6762268159, app-argument=${APP_STORE_URL}`,
     },
     category: "health",
+    formatDetection: { telephone: false },
+    appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: "black-translucent" },
   };
 }
 

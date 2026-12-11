@@ -8,7 +8,8 @@ export async function buildHomeStructuredData(locale: Locale) {
   const tMeta = await getTranslations({ locale, namespace: "meta" });
   const tFaq = await getTranslations({ locale, namespace: "faq" });
   const site = getSiteOrigin();
-  const pageUrl = `${site.origin.replace(/\/$/, "")}/${locale}`;
+  const origin = site.origin.replace(/\/$/, "");
+  const pageUrl = `${origin}/${locale}`;
 
   const softwareApplication = {
     "@context": "https://schema.org",
@@ -34,6 +35,17 @@ export async function buildHomeStructuredData(locale: Locale) {
       url: APP_STORE_URL,
       availability: "https://schema.org/InStock",
     },
+    screenshot: ["01-today", "02-add-food", "03-food-detail", "07-fasting", "08-progress"].map(
+      (name) => `${origin}/app/en/${name}.jpg`,
+    ),
+    featureList: [
+      "AI food photo scanner",
+      "Calorie and macro tracking",
+      "Intermittent fasting timer",
+      "Water and weight tracking",
+      "Gym workout timer",
+      "Apple Watch app",
+    ],
     downloadUrl: APP_STORE_URL,
     installUrl: APP_STORE_URL,
     url: pageUrl,
@@ -54,7 +66,8 @@ export async function buildHomeStructuredData(locale: Locale) {
     name: "NutriVibe",
     alternateName: "NutriVibe - AI Food Scanner",
     url: site.origin,
-    logo: `${site.origin.replace(/\/$/, "")}/mascot/vibe_idle.png`,
+    logo: `${site.origin.replace(/\/$/, "")}/brand/icon.png`,
+    sameAs: [APP_STORE_URL],
   };
 
   const faqPage = {

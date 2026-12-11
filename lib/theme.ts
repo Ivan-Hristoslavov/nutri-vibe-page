@@ -2,7 +2,7 @@ export const THEME_STORAGE_KEY = "theme";
 export const THEME_OPTIONS = ["light", "dark"] as const;
 export type ThemeName = (typeof THEME_OPTIONS)[number];
 
-export const DEFAULT_THEME: ThemeName = "light";
+export const DEFAULT_THEME: ThemeName = "dark";
 
 /** Blocking script for <head> — runs before paint to avoid theme flash. */
 export function getThemeInitScript(): string {

@@ -12,7 +12,8 @@ export type AppStoreClickLocation =
   | "pricing_free"
   | "pricing_pro"
   | "pricing_ai"
-  | "final_cta";
+  | "final_cta"
+  | "footer";
 
 type AppStoreLinkProps = Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href"> & {
   location: AppStoreClickLocation;
