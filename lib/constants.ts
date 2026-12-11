@@ -4,6 +4,7 @@ export const APP_STORE_URL =
 export function getSiteOrigin(): URL {
   const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
   const raw =
+    process.env.SITE_URL ??
     process.env.NEXT_PUBLIC_SITE_URL ??
     (vercelHost ? `https://${vercelHost}` : "http://localhost:3000");
   try {
